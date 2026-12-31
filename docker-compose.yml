@@ -1,0 +1,7 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment: {POSTGRES_USER: ps1, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}", POSTGRES_DB: ps1}
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["ps1data:/var/lib/postgresql/data"]
+volumes: {ps1data: {}}
